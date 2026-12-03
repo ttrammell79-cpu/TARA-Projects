@@ -1,0 +1,14 @@
+{
+  "name": "TARA Field Day Logger",
+  "short_name": "FD Logger",
+  "start_url": "fieldday-log.php",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d0f14",
+  "theme_color": "#0d0f14",
+  "icons": [
+    { "src": "images/net-control-logo.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "images/net-control-logo.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

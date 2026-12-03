@@ -1,0 +1,11 @@
+# server-side data (events, contacts, scores) is never committed
+data/
+**/data/
+*.log
+*.jsonl
+*.lock
+# secrets / config
+config*.php
+*secret*
+*vapid*
+.env
